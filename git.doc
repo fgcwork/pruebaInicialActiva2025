@@ -4,5 +4,6 @@ git init -> inicializar el repositorio
 se ponen carpetas y rutas que no queremos incluir en el repositorio.
 git add-> añadir archivos en el area de preparacion
 git add . -> se añaden todos los archivos de proyectos que no esten.
-git commit -> nueva version dentro de tu repositorio."con descripcion"
+git commit -m  -> nueva version dentro de tu repositorio."con descripcion"
+git log -> ver comits.
 
