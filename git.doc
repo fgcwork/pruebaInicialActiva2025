@@ -1,0 +1,8 @@
+#COSAS GIT#
+git init -> inicializar el repositorio
+.gitignore -> archivos que no queremos controlar
+se ponen carpetas y rutas que no queremos incluir en el repositorio.
+git add-> añadir archivos en el area de preparacion
+git add . -> se añaden todos los archivos de proyectos que no esten.
+git commit -> nueva version dentro de tu repositorio."con descripcion"
+
